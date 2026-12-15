@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>a4_detector</name>
+  <version>0.1.0</version>
+  <description>Black-bordered A4 paper detection preview for ROS 1.</description>
+  <maintainer email="172698860+zaoan0@users.noreply.github.com">zaoan0</maintainer>
+  <license>Unspecified</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <depend>cv_bridge</depend>
+  <depend>rospy</depend>
+  <depend>sensor_msgs</depend>
+</package>
